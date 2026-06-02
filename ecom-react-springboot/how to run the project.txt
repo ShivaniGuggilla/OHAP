@@ -1,0 +1,10 @@
+Running front-end;
+=================
+
+ecom-react-springboot-ai\front-end>npm run dev
+
+
+Admin Login Credentials:
+-----------------------
+Email: admin1@gmail.com
+Password: 12345
